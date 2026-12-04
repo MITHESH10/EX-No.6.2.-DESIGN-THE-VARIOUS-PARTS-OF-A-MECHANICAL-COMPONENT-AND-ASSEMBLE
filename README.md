@@ -24,30 +24,47 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1.	Open Autodesk Fusion 360 and create a new design.
+2.	Select Create Sketch and choose the XY plane.
+<img width="619" height="620" alt="image" src="https://github.com/user-attachments/assets/e58ca8fb-0510-49b4-b986-17041c343898" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+ 
+3.	Draw a rectangle using the Rectangle tool
+<img width="714" height="443" alt="image" src="https://github.com/user-attachments/assets/054b086d-6339-4e20-ad7c-d1eb50e922c8" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+4.	Apply the required dimensions using the Sketch Dimension tool.
+5.	Finish the sketch and use the Extrude command to provide thickness to the seat.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+ 
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/9d52f91d-c500-458a-9932-5a7cbf90448d" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+7.	Select the bottom face of the seat and create a new sketch.
+8.	Draw rectangular profiles at the four corners of the seat to form the chair legs.
+9.	Finish the sketch and use the Extrude command to extend the legs downwards.
+10.	Check the alignment and height of all four legs.
+<img width="940" height="421" alt="image" src="https://github.com/user-attachments/assets/74e6f591-1de5-400c-9964-a94d1041677a" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+ 
+11.	Select the rear portion of the chair seat and create a new sketch.
+12.	Draw two long rectangular profiles to form the vertical backrest supports.
+13.	Use the Extrude command to give thickness to the backrest supports.
+14.	Position the two supports properly behind the chair seat.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+  <img width="774" height="624" alt="image" src="https://github.com/user-attachments/assets/1f646bb6-546f-4245-8499-8ab0a053bb45" />
+
+15.	Create a new sketch between the two vertical backrest supports.
+16.	Draw horizontal rectangular profiles to form the backrest connecting bars.
+17.	Finish the sketch and use the Extrude command to provide thickness to the connecting bars.
+18.	Repeat the same procedure to create the remaining horizontal support.
+19.	Join and align all the components to complete the chair structure.
+20.	Apply the required appearance or material using the Appearance tool.
+21.	Save the completed 3D model using Ctrl + S.
+22.	use drawing
+ 
+<img width="940" height="492" alt="image" src="https://github.com/user-attachments/assets/774266b2-57f6-455a-adfd-9380eaca82cd" />
 
 ## OUTPUT:
+<img width="940" height="788" alt="image" src="https://github.com/user-attachments/assets/878445ae-6afd-441c-b3f5-89385494fc6d" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
